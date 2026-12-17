@@ -67,12 +67,31 @@ header {
 }
 
 .header-btn {
-  font-weight: 400;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
   border: 2px solid var(--border-dark);
   background-color: var(--panel-bg);
   border-radius: 5px;
-  padding: 6px 18px;
+  padding: 6px 14px;
+  min-width: 110px;
   width: 150px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.header-btn:hover {
+  background-color: var(--accent-bone);
+  border-color: var(--accent-brown);
+}
+
+.header-btn:focus-visible {
+  outline: 2px solid var(--accent-amber);
+  outline-offset: 2px;
+}
+
+.header-btn:active {
+  transform: translateY(1px);
 }
 
 #app {
