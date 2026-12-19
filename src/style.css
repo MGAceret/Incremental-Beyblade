@@ -17,10 +17,6 @@ body {
   padding: 24px 0;
   background-color: var(--bg-main);
   font-family: var(--font-family);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  align-items: flex-start;
   min-height: 100vh;
   box-sizing: border-box;
   display: grid;
@@ -33,7 +29,7 @@ header {
   grid-template-columns: 2fr 1fr;
   border-bottom: 2px solid var(--border-dark);
   width: 100%;
-  padding: 0 24px;
+  padding: 0 24px 16px;
   box-sizing: border-box;
 }
 
@@ -61,9 +57,9 @@ header {
 
 .header-actions {
   display: flex;
-  justify-content: space-evenly;
+  justify-content: flex-end;
+  gap: 20px;
   align-items: center;
-
 }
 
 .header-btn {
